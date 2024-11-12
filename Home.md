@@ -35,7 +35,7 @@ Este conteúdo visa explorar conceitos de Programação Orientada a Objetos (POO
 
 ---
 
-[## 1. Introdução aos Design Patterns](https://github.com/maicomoreira/design-patterns/wiki/Introdu%C3%A7%C3%A3o-aos-Design-Patterns)
+## [1. Introdução aos Design Patterns](https://github.com/maicomoreira/design-patterns/wiki/Introdu%C3%A7%C3%A3o-aos-Design-Patterns)
 
 ### Conteúdo:
 - Importância dos padrões de projeto para a qualidade de software: correção, robustez, flexibilidade e reusabilidade.
