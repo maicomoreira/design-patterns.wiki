@@ -341,8 +341,4 @@ Clara, ao aplicar corretamente a POO, consegue interpretar e criticar diagramas 
 
 A revisão dos conceitos de POO e a prática de interpretá-los em diagramas UML e códigos são passos essenciais para desenvolver software de qualidade. Com os exemplos e boas práticas discutidas, Lucas percebe a importância de organizar seu código em torno de classes, objetos e relacionamentos bem definidos, enquanto Clara já colhe os frutos de um código mais escalável e legível.
 
-> **Apelo à ação**: Comece hoje mesmo a aplicar os conceitos de POO no seu código e interprete diagramas UML para entender as relações entre classes. Revise seus códigos em busca de más práticas e faça ajustes para tornar seu software mais robusto e flexível.
-
----
-
-Esse modelo fornece uma visão abrangente de POO, combinando teoria com práticas aplicadas, o que facilita a compreensão e aplicação dos conceitos. Posso ajudar a ajustar ou expandir algum ponto específico?
+> Comece hoje mesmo a aplicar os conceitos de POO no seu código e interprete diagramas UML para entender as relações entre classes. Revise seus códigos em busca de más práticas e faça ajustes para tornar seu software mais robusto e flexível.
