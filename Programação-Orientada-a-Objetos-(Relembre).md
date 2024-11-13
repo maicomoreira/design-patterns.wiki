@@ -1,4 +1,4 @@
-# Revisão de Conceitos de Programação Orientada a Objetos (POO)
+# Revisão de Conceitos
 
 ## 1. Introdução
 
