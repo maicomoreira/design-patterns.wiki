@@ -137,103 +137,6 @@ class Program
         biblioteca.ListarUsuarios();
     }
 }
-
-
-public class Livro
-{
-    public string Titulo { get; set; }
-    public string Autor { get; set; }
-
-    public Livro(string titulo, string autor)
-    {
-        Titulo = titulo;
-        Autor = autor;
-    }
-
-    public void ExibirDetalhes()
-    {
-        Console.WriteLine($"Título do Livro: {Titulo}, Autor: {Autor}");
-    }
-}
-
-public class Usuario
-{
-    public string Nome { get; set; }
-
-    public Usuario(string nome)
-    {
-        Nome = nome;
-    }
-
-    public void ExibirDetalhes()
-    {
-        Console.WriteLine($"Nome do Usuário: {Nome}");
-    }
-}
-
-public class Biblioteca
-{
-    public List<Livro> Livros { get; set; } = new List<Livro>();
-    public List<Usuario> Usuarios { get; set; } = new List<Usuario>();
-
-    public void AdicionarLivro(Livro livro)
-    {
-        Livros.Add(livro);
-        Console.WriteLine($"Livro '{livro.Titulo}' adicionado à biblioteca.");
-    }
-
-    public void AdicionarUsuario(Usuario usuario)
-    {
-        Usuarios.Add(usuario);
-        Console.WriteLine($"Usuário '{usuario.Nome}' registrado na biblioteca.");
-    }
-
-    public void ListarLivros()
-    {
-        Console.WriteLine("Lista de Livros na Biblioteca:");
-        foreach (var livro in Livros)
-        {
-            livro.ExibirDetalhes();
-        }
-    }
-
-    public void ListarUsuarios()
-    {
-        Console.WriteLine("Lista de Usuários na Biblioteca:");
-        foreach (var usuario in Usuarios)
-        {
-            usuario.ExibirDetalhes();
-        }
-    }
-}
-
-// Exemplo de uso
-class Program
-{
-    static void Main()
-    {
-        // Clara define uma biblioteca
-        Biblioteca biblioteca = new Biblioteca();
-
-        // Clara cria livros e usuários
-        Livro livro1 = new Livro("C# Programming Basics", "John Doe");
-        Livro livro2 = new Livro("Advanced C#", "Jane Smith");
-
-        Usuario usuario1 = new Usuario("Alice");
-        Usuario usuario2 = new Usuario("Bob");
-
-        // Clara adiciona livros e usuários à biblioteca
-        biblioteca.AdicionarLivro(livro1);
-        biblioteca.AdicionarLivro(livro2);
-
-        biblioteca.AdicionarUsuario(usuario1);
-        biblioteca.AdicionarUsuario(usuario2);
-
-        // Clara lista todos os livros e usuários
-        biblioteca.ListarLivros();
-        biblioteca.ListarUsuarios();
-    }
-}
 ```
 
 ***
@@ -294,11 +197,14 @@ Agora, pense da seguinte forma:
 Tipos de relacionamento em POO incluem:
 
 - **Associação**: Uma classe usa outra classe (exemplo: uma biblioteca tem livros).
-- **Agregação**: Uma classe é composta de outras, mas elas podem existir de forma independente (exemplo: uma biblioteca possui livros, mas os livros podem existir fora da biblioteca).
+
+- **Agregação**: Uma classe é composta de outras, mas elas podem existir de forma independente (exemplo: uma biblioteca possui livros, mas os livros podem existir fora da biblioteca). 
+
 - **Composição**: Uma classe contém outra classe, e ambas têm um ciclo de vida interdependente (exemplo: uma casa e seus cômodos).
+
 - **Herança**: Uma classe herda características de outra (exemplo: uma classe **Ebook** pode herdar de **Livro**).
 
-> **Descrição da imagem sugerida**: Diagrama UML mostrando os relacionamentos entre as classes Biblioteca, Livro e Usuário, evidenciando associação, agregação e composição.
+
 
 ### Multiplicidade em POO
 
