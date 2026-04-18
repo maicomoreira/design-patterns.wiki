@@ -1,193 +1,36 @@
-# Design Patterns
+# Design Patterns — índice da Wiki
 
-## Padrões de Projeto
-- Correção
-- Robustez
-- Flexibilidade
-- Reusabilidade
-- Eficiência
-- Padrões de Interface
-- Padrões de Responsabilidade
-- Padrões de Construção
-- Padrões de Operação
-- Padrões de Extensão
-- Padrões e Programação GUI
-- Padrões Arquiteturais e Frameworks
-- Padrão MVC
-- Componentes
+**Fonte canônica:** artigos, roadmap e ligação com o código ficam no repositório principal, pasta [`docs/`](https://github.com/maicomoreira/design-patterns/tree/main/docs). Alterações devem ser feitas **lá** (via pull request). Esta wiki funciona como **atalho de navegação** e arquivo de páginas legadas.
 
-## Competências
-- **Conhecer, Analisar e Projetar Sistemas de Informação com Qualidade.**
+| Recurso | Link |
+|--------|------|
+| Repositório | [maicomoreira/design-patterns](https://github.com/maicomoreira/design-patterns) |
+| Roadmap didático | [`docs/roadmap.md` no `main`](https://github.com/maicomoreira/design-patterns/blob/main/docs/roadmap.md) |
+| Índice da documentação | [`docs/README.md`](https://github.com/maicomoreira/design-patterns/blob/main/docs/README.md) |
+| Como contribuir | [`CONTRIBUTING.md`](https://github.com/maicomoreira/design-patterns/blob/main/CONTRIBUTING.md) |
+| Template de artigo | [`docs/templates/artigo-linkedin.md`](https://github.com/maicomoreira/design-patterns/blob/main/docs/templates/artigo-linkedin.md) |
 
-## Habilidades
-- Analisar, compreender, inferir e descrever sistemas a partir de seus elementos básicos, estudando suas partes.
-- Criticar e avaliar documentos técnicos, softwares específicos e projetos, interpretando a situação real do caso específico.
-- Sintetizar e expor a situação problema, relacionando elementos fundamentais.
-- Dominar vocabulário específico, usando corretamente vocabulários, expressões e termos técnicos em projetos, sistemas e documentos.
-- Planejar, programar e projetar a análise ou construção de um software ou projeto em informática.
-- Modelar e compreender a análise e a diagramação de soluções para diversos tipos de problemas computacionais.
+## Trilha foundation (artigos no repositório)
 
----
+| Tópico | `artigo.md` |
+|--------|----------------|
+| Introdução aos Design Patterns | [link](https://github.com/maicomoreira/design-patterns/blob/main/docs/foundation/01-introducao-design-patterns/artigo.md) |
+| Revisão de POO | [link](https://github.com/maicomoreira/design-patterns/blob/main/docs/foundation/02-revisao-poo/artigo.md) |
+| Visão geral GoF e SOLID | [link](https://github.com/maicomoreira/design-patterns/blob/main/docs/foundation/03-visao-geral-gof-e-solid/artigo.md) |
 
-# Conteúdo e Objetivos de Design Patterns
+## Padrões com material no currículo (pastas em `docs/`)
 
-Este conteúdo visa explorar conceitos de Programação Orientada a Objetos (POO), padrões de projeto GoF, princípios SOLID e exemplos práticos com C# e UML.
+| Padrão | Pasta |
+|--------|--------|
+| Singleton | [docs/patterns/creational/singleton](https://github.com/maicomoreira/design-patterns/tree/main/docs/patterns/creational/singleton) |
+| Template Method | [docs/patterns/behavioral/template-method](https://github.com/maicomoreira/design-patterns/tree/main/docs/patterns/behavioral/template-method) |
+| Strategy | [docs/patterns/behavioral/strategy](https://github.com/maicomoreira/design-patterns/tree/main/docs/patterns/behavioral/strategy) |
 
----
+Listados adicionais por família: [criação](https://github.com/maicomoreira/design-patterns/tree/main/docs/patterns/creational), [estrutura](https://github.com/maicomoreira/design-patterns/tree/main/docs/patterns/structural), [comportamento](https://github.com/maicomoreira/design-patterns/tree/main/docs/patterns/behavioral).
 
-## [1. Introdução aos Design Patterns](https://github.com/maicomoreira/design-patterns/wiki/Introdu%C3%A7%C3%A3o-aos-Design-Patterns)
+## Páginas legadas (wiki)
 
-### Conteúdo:
-- Importância dos padrões de projeto para a qualidade de software: correção, robustez, flexibilidade e reusabilidade.
-- Conceitos fundamentais de design patterns e como eles se integram na engenharia de software.
+Rascunhos com HTML e imagens podem diferir dos textos em `docs/`; tratados como **não canônicos** até migração.
 
-### Objetivo:
-- Apresentar a relevância e o impacto dos design patterns no desenvolvimento de software de qualidade.
-
----
-
-## 2. Revisão de Conceitos de Programação Orientada a Objetos (POO)
-
-### Conteúdo:
-- Conceitos de classe, objeto, atributos, propriedades.
-- Tipos e relacionamentos em POO.
-- Multiplicidade em POO.
-- Principais erros e más práticas em POO.
-
-### Prática:
-- Interpretar e criticar diagramas UML de POO.
-- Desenvolver exemplos de código em C# e Python para demonstrar relacionamentos e multiplicidade.
-
-### Objetivo:
-- Relembrar conceitos fundamentais de POO.
-- Interpretar diagramas UML.
-- Diferenciar relacionamentos e analisar exemplos de código.
-- Identificar e corrigir más práticas em POO.
-
----
-
-## 3. Visão Geral sobre Padrões de Projeto
-
-### Conteúdo:
-- Introdução aos padrões GoF: criação, estruturais e comportamentais.
-- Princípios SOLID (definição e explicação).
-- Erros comuns e benefícios de cada princípio SOLID.
-
-### Prática:
-- Implementação de princípios SOLID em C# e Python.
-- Exemplos de código utilizando padrões GoF.
-
-### Objetivo:
-- Definir e classificar padrões de projeto.
-- Aplicar princípios SOLID para melhorar a qualidade do código.
-
----
-
-## 4. Padrão MVC
-
-### Conteúdo:
-- Como modelar um projeto em MVC.
-- Variações do MVC e alternativas modernas (MVVM, MVP).
-- Uso das ferramentas Enterprise Architect (EA) e Draw.io.
-- Exportação/Importação de classes no EA e no Visual Studio Code.
-- Modelagem de projetos em MVC no Visual Studio Code.
-
-### Prática:
-- Definir e implementar o padrão MVC em projetos práticos.
-- Organizar projetos utilizando ferramentas de engenharia de software.
-
-### Objetivo:
-- Implementar e organizar projetos seguindo o padrão MVC.
-- Integrar ferramentas como EA e Draw.io no fluxo de desenvolvimento.
-
----
-
-## 5. Conceitos e Exemplos em UML, C# e Python
-
-### Conteúdo:
-- Herança, Classe Abstrata, Interface, Polimorfismo, Sobrecarga de método (em UML e C#).
-
-### Prática:
-- Criar programas que demonstrem herança, classes abstratas, interfaces e polimorfismo em C#.
-- Diagramar conceitos usando UML para visualização clara.
-- Atividade prática de criação de um diagrama UML completo para um problema específico.
-
-### Objetivo:
-- Relembrar e resolver problemas relacionados à POO.
-- Criar exemplos práticos em C# que implementem conceitos avançados de POO.
-- Exercitar a criação e análise de diagramas UML complexos.
-
----
-
-## 6. Padrão GoF – Criação de Objetos: Singleton
-
-### Conteúdo:
-- Conceito e exemplo de implementação do padrão Singleton.
-- Implementação de Singleton em Console, Form e Web.
-- Variações do Singleton (Singleton thread-safe, Singleton com Lazy Initialization).
-
-### Prática:
-- Implementar o padrão Singleton em diferentes cenários (Console, Web, Form).
-- Atividade prática: sobrescrita do método ToString() e uso de StringBuilder.
-
-### Objetivo:
-- Definir e demonstrar o padrão Singleton.
-- Desenvolver projetos que utilizem o padrão Singleton em diferentes contextos.
-- Compreender variações do Singleton e aplicabilidade.
-
----
-
-## 7. Padrão GoF – Comportamental – Template Method
-
-### Conteúdo:
-- Conceito do padrão Template Method.
-- Contexto de uso e exemplos comuns do Template Method.
-
-### Prática:
-- Implementar o padrão Template Method em um projeto prático.
-
-### Objetivo:
-- Definir e demonstrar o padrão Template Method.
-- Desenvolver um projeto utilizando Template Method.
-
----
-
-## 8. Padrão GoF – Comportamental – Strategy
-
-### Conteúdo:
-- Conceito do padrão Strategy.
-- Contexto de uso e vantagens do Strategy em comparação com outras abordagens.
-
-### Prática:
-- Implementar o padrão Strategy em um projeto prático.
-
-### Objetivo:
-- Definir e demonstrar o padrão Strategy.
-- Desenvolver um projeto utilizando o padrão Strategy.
-
----
-
-## 9. Anti-padrões Comuns em Design Patterns
-
-### Conteúdo:
-- Introdução aos anti-padrões: práticas que resolvem problemas de forma inadequada.
-- Exemplos de anti-padrões comuns como God Object e Singleton excessivo.
-
-### Objetivo:
-- Reconhecer anti-padrões e entender por que são práticas a serem evitadas.
-- Evitar armadilhas comuns ao implementar design patterns.
-
----
-
-## Conclusão e Próximos Passos
-
-Este plano de conteúdo visa fortalecer o entendimento de conceitos fundamentais de POO, padrões de projeto GoF e boas práticas de design, com uma abordagem focada em exemplos práticos e atividades em C#, Python e UML.
-
-### Próximos Passos:
-- Incentivar a exploração de frameworks e bibliotecas que utilizam design patterns.
-- Referências para frameworks modernos e padrões adicionais para estudo contínuo.
-
----
-
-Este roteiro será disponibilizado no GitHub para consulta e desenvolvimento contínuo.
-
+- [Introdução aos Design Patterns (wiki)](Introdução-aos-Design-Patterns)
+- [Programação Orientada a Objetos — Relembre (wiki)](Programação-Orientada-a-Objetos-(Relembre))
